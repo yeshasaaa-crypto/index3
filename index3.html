@@ -1,0 +1,90 @@
+<html>
+<head>
+    <title>Penggunaan ATM Bank</title>
+    <style>
+        body {
+            background-color: #ffe6f0;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 400px;
+            margin: 50px auto;
+            background-color: #fff0f5;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            color: #cc0066;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #ff66a3;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #e0558f;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Form Penggunaan ATM Bank</h2>
+
+    <form>
+        <label>Nama Nasabah:</label>
+        <input type="text" name="nama">
+
+        <label>No. Rekening:</label>
+        <input type="text" name="rekening">
+
+        <label>Nama Bank:</label>
+        <input type="text" name="bank">
+
+        <label>Metode Transaksi:</label>
+        <select name="metode">
+            <option>Tarik Tunai</option>
+            <option>Transfer</option>
+            <option>Cek Saldo</option>
+            <option>Pembayaran</option>
+        </select>
+
+        <label>Jumlah Transaksi:</label>
+        <input type="number" name="jumlah">
+
+        <label>Tanggal Transaksi:</label>
+        <input type="date" name="tanggal">
+
+        <label>Keterangan:</label>
+        <input type="text" name="keterangan">
+
+        <button type="submit">Simpan</button>
+    </form>
+</div>
+
+</body>
+</html>
